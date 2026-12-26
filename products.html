@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse our shelves and calculate your basket total.">
+  <title>Products | Aand Azaiez</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Aref+Ruqaa&amp;family=Nunito+Sans:wght@400;700&amp;family=Yeseva+One&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="products-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="44" height="44">Aand Azaiez <span lang="ar" dir="rtl">عند عزيّز</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">☰ Menu <span lang="ar" dir="rtl">القائمة</span></button>
+    <nav id="main-nav" class="main-nav" aria-label="Main">
+      <a href="index.html">Home <span lang="ar" dir="rtl">الرئيسية</span></a>
+      <a href="products.html" aria-current="page">Products <span lang="ar" dir="rtl">المنتجات</span></a>
+      <a href="contact.html">Contact <span lang="ar" dir="rtl">اتصل بنا</span></a>
+    </nav>
+  </header>
+  <div class="awning" aria-hidden="true"></div>
+  <main>
+    <section class="intro">
+      <h1>Treasures from our grocery</h1>
+      <p class="ar title-ar" lang="ar" dir="rtl">كنوز دكّاننا</p>
+      <p>Step into our 1990s corner shop. Pick your favourites from the shelves and fill your basket.</p>
+      <p class="ar" lang="ar" dir="rtl">ادخل إلى دكّان التسعينات، اختر ما تحب من الرفوف واملأ قفّتك.</p>
+    </section>
+    <section aria-labelledby="catalogue-title">
+      <h2 id="catalogue-title">From our shelves <span class="ar" lang="ar" dir="rtl">من رفوفنا</span></h2>
+      <div class="product-grid">
+        <article class="product-card" id="boga-card">
+          <img src="images/boga.png" alt="Boga Cidre — بوقا سيدر" width="500" height="500">
+          <div class="card-body">
+            <h3><span lang="fr">Boga Cidre</span> — <span class="ar" lang="ar" dir="rtl">بوقا سيدر</span></h3>
+            <p>A fizzy Tunisian favourite. Serve it very cold.</p>
+            <p class="ar" lang="ar" dir="rtl">مشروب غازي تونسي محبوب، يُقدَّم باردًا جدًا.</p>
+            <p class="size">33 cl can <span class="ar" lang="ar" dir="rtl">علبة 33 صل</span></p>
+            <p class="price-tag">0.250 TND</p>
+            <div class="quantity-row">
+              <label for="boga">Quantity <span class="ar" lang="ar" dir="rtl">الكمية</span></label>
+              <input class="quantity" type="number" id="boga" data-name="Boga Cidre" data-arabic="بوقا سيدر" data-price="0.250" min="0" max="50" step="1" value="0">
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="harissa-card">
+          <img src="images/harissa.png" alt="Harissa — هريسة" width="467" height="600">
+          <div class="card-body">
+            <h3><span lang="fr">Harissa</span> — <span class="ar" lang="ar" dir="rtl">هريسة</span></h3>
+            <p>Fiery red pepper paste for every pantry.</p>
+            <p class="ar" lang="ar" dir="rtl">معجون فلفل أحمر حارّ لا تخلو منه دار.</p>
+            <p class="size">Small tin <span class="ar" lang="ar" dir="rtl">علبة صغيرة</span></p>
+            <p class="price-tag">0.300 TND</p>
+            <div class="quantity-row">
+              <label for="harissa">Quantity <span class="ar" lang="ar" dir="rtl">الكمية</span></label>
+              <input class="quantity" type="number" id="harissa" data-name="Harissa" data-arabic="هريسة" data-price="0.300" min="0" max="50" step="1" value="0">
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="olive-oil-card">
+          <img src="images/olive-oil.png" alt="Huile d’olive tunisienne — زيت الزيتون التونسي" width="300" height="300">
+          <div class="card-body">
+            <h3><span lang="fr">Huile d’olive tunisienne</span> — <span class="ar" lang="ar" dir="rtl">زيت الزيتون التونسي</span></h3>
+            <p>Golden extra virgin oil, perfect with bread.</p>
+            <p class="ar" lang="ar" dir="rtl">زيت بكر ممتاز، لذيذ مع الخبز.</p>
+            <p class="size">750 ml bottle <span class="ar" lang="ar" dir="rtl">قارورة 750 مل</span></p>
+            <p class="price-tag">2.400 TND</p>
+            <div class="quantity-row">
+              <label for="olive-oil">Quantity <span class="ar" lang="ar" dir="rtl">الكمية</span></label>
+              <input class="quantity" type="number" id="olive-oil" data-name="Huile d’olive tunisienne" data-arabic="زيت الزيتون التونسي" data-price="2.400" min="0" max="50" step="1" value="0">
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="dates-card">
+          <img src="images/dates.png" alt="Dattes Deglet Nour — تمر دقلة النور" width="308" height="234">
+          <div class="card-body">
+            <h3><span lang="fr">Dattes Deglet Nour</span> — <span class="ar" lang="ar" dir="rtl">تمر دقلة النور</span></h3>
+            <p>Sweet dates from the southern oases.</p>
+            <p class="ar" lang="ar" dir="rtl">تمر حلو من واحات الجنوب.</p>
+            <p class="size">500 g <span class="ar" lang="ar" dir="rtl">500 غ</span></p>
+            <p class="price-tag">1.400 TND</p>
+            <div class="quantity-row">
+              <label for="dates">Quantity <span class="ar" lang="ar" dir="rtl">الكمية</span></label>
+              <input class="quantity" type="number" id="dates" data-name="Dattes Deglet Nour" data-arabic="تمر دقلة النور" data-price="1.400" min="0" max="50" step="1" value="0">
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="sardines-card">
+          <img src="images/sardines.png" alt="Sardines tunisiennes — سردينة تونسية" width="366" height="240">
+          <div class="card-body">
+            <h3><span lang="fr">Sardines tunisiennes</span> — <span class="ar" lang="ar" dir="rtl">سردينة تونسية</span></h3>
+            <p>Tender spiced sardines for a quick snack.</p>
+            <p class="ar" lang="ar" dir="rtl">سردينة متبّلة وطريّة لأكلة خفيفة.</p>
+            <p class="size">1 tin <span class="ar" lang="ar" dir="rtl">علبة واحدة</span></p>
+            <p class="price-tag">0.350 TND</p>
+            <div class="quantity-row">
+              <label for="sardines">Quantity <span class="ar" lang="ar" dir="rtl">الكمية</span></label>
+              <input class="quantity" type="number" id="sardines" data-name="Sardines tunisiennes" data-arabic="سردينة تونسية" data-price="0.350" min="0" max="50" step="1" value="0">
+            </div>
+          </div>
+        </article>
+        <article class="product-card" id="pasta-card">
+          <img src="images/pasta.png" alt="Pâtes tunisiennes — مقرونة تونسية" width="500" height="433">
+          <div class="card-body">
+            <h3><span lang="fr">Pâtes tunisiennes</span> — <span class="ar" lang="ar" dir="rtl">مقرونة تونسية</span></h3>
+            <p>Durum wheat elbow pasta for family meals.</p>
+            <p class="ar" lang="ar" dir="rtl">مقرونة من القمح الصلب لأكلات العائلة.</p>
+            <p class="size">500 g packet <span class="ar" lang="ar" dir="rtl">كيس 500 غ</span></p>
+            <p class="price-tag">0.320 TND</p>
+            <div class="quantity-row">
+              <label for="pasta">Quantity <span class="ar" lang="ar" dir="rtl">الكمية</span></label>
+              <input class="quantity" type="number" id="pasta" data-name="Pâtes tunisiennes" data-arabic="مقرونة تونسية" data-price="0.320" min="0" max="50" step="1" value="0">
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="note"><small>Prices are fictional, 1990s-inspired estimates, not historical records.</small> <small class="ar" lang="ar" dir="rtl">الأسعار تقديرية خيالية مستوحاة من التسعينات، وليست أسعارًا تاريخية موثّقة.</small></p>
+    </section>
+    <section class="basket" aria-labelledby="basket-title">
+      <h2 id="basket-title">Your Shopping Basket — <span lang="ar" dir="rtl">قفّتك</span></h2>
+      <p>Choose quantities (0 to 50), then calculate your total. <span class="ar" lang="ar" dir="rtl">اختر الكميات (من 0 إلى 50) ثم احسب المجموع.</span></p>
+      <ul id="summary-list"></ul>
+      <p id="message" role="alert"></p>
+      <p class="total" aria-live="polite">Total <span class="ar" lang="ar" dir="rtl">المجموع</span>: <strong id="total">0.000 TND</strong></p>
+      <button type="button" id="calculate-button">Calculate Total <span class="ar" lang="ar" dir="rtl">احسب المجموع</span></button>
+      <button type="button" id="reset-button">Reset <span class="ar" lang="ar" dir="rtl">إعادة ضبط</span></button>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p class="brand">Aand Azaiez <span lang="ar" dir="rtl">عند عزيّز</span></p>
+      <p>Your neighbourhood grocery, the way you remember it.</p>
+      <p lang="ar" dir="rtl">بقالة الحي كما تتذكرونها.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="index.html">Home <span lang="ar" dir="rtl">الرئيسية</span></a>
+      <a href="products.html" aria-current="page">Products <span lang="ar" dir="rtl">المنتجات</span></a>
+      <a href="contact.html">Contact <span lang="ar" dir="rtl">اتصل بنا</span></a>
+    </nav>
+    <address>
+      <p>12 Market Street, Tunis</p>
+      <p lang="ar" dir="rtl">12 نهج السوق، تونس</p>
+      <p><a href="tel:+21671000000">+216 71 000 000</a></p>
+      <p><a href="mailto:hello@aandazaiez.example">hello@aandazaiez.example</a></p>
+    </address>
+    <p class="copyright">© 2026 Aand Azaiez. Fictional business, university project. <span lang="ar" dir="rtl">متجر خيالي، مشروع جامعي.</span></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
